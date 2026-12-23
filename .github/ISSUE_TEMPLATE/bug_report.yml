@@ -1,0 +1,41 @@
+name: Report a bug
+description: Something went wrong while finding, installing or playing North Pole.
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping improve North Pole. Please search [existing issues](https://github.com/Harumin-GamingFervor/North-Pole/issues) first. Reports are public. Remove private server addresses, personal file paths and account details from screenshots or logs.
+  - type: input
+    id: versions
+    attributes:
+      label: Minecraft and North Pole versions
+      placeholder: "Java 26.4.1, North Pole 1.0"
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What happened?
+      description: Describe what you expected and what you saw instead. A screenshot or a short error message can help.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How can we try it?
+      description: Tell us what you did just before the problem. Include the game mode and whether it happens every time if you know.
+    validations:
+      required: true
+  - type: input
+    id: location
+    attributes:
+      label: World seed and coordinates
+      description: Optional for maps, terrain or village problems. Only share a seed you can make public.
+      placeholder: "Seed 2641, X -2304, Y 216, Z -2288"
+  - type: textarea
+    id: setup
+    attributes:
+      label: World and server setup
+      description: Was this a new world? Singleplayer or server? List any other data packs, mods or server software that may be relevant.

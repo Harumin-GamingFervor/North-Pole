@@ -1,0 +1,17 @@
+name: Suggest an idea
+description: Share a way to improve the journey or the village.
+title: "[Idea] "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you change or add?
+      description: Describe the part of North Pole you have in mind and what a player would do there.
+    validations:
+      required: true
+  - type: textarea
+    id: reason
+    attributes:
+      label: How would it improve a visit?
+      description: Tell us what inspired the idea or what problem it would solve.
