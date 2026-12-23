@@ -1,0 +1,25 @@
+# The generator and packaging script recreate these outputs.
+/pack/
+/*.zip
+
+# Keep local builds, test worlds and older development records private.
+/previous/
+/.work/
+/saves/
+/logs/
+/node_modules/
+/verification/*
+!/verification/1.2.1-rc2/
+/previews/*
+!/previews/North-Pole.png
+!/previews/Roads.png
+!/previews/Expedition.png
+!/previews/Claus-Lodge.png
+!/previews/Tree-Floor.png
+!/previews/Workshop-Door.png
+
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+*.tmp
