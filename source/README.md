@@ -2,6 +2,10 @@
 
 This folder contains the editable generator. It builds the game files in `pack/` and the installer ZIP in the project root. Make lasting edits in `source/`. Building leaves Minecraft saves unchanged.
 
+## License
+
+The [North Pole Community License](../LICENSE.txt) covers the original code and content. Study, build and test locally, make private edits for personal use or submit a fix through GitHub. A public fork for contributing a fix does not grant permission to publish a separate release. [Read the permissions summary](../README.md#license-and-permissions).
+
 ## Build
 
 Run these commands in PowerShell from the repository root. Use Node.js 22 or later and PowerShell 7. No package installation or network access is required.
@@ -11,9 +15,11 @@ node ./source/build.cjs
 & ./source/package.ps1
 ```
 
-The first command writes the pack. The second creates `North-Pole-1.0-Java-26.4.1.zip`. It places `pack.mcmeta`, `pack.png` and `data` at the archive root, then reads every entry back and compares its SHA-256 hash with the file on disk. It packages all files under `pack`. If you remove a generated resource, remove its obsolete output file too. Keep unrelated files outside the pack tree.
+The first command writes the pack and copies the repository’s `LICENSE.txt` without modification. The second checks that the generated license is present and identical to the original before opening the ZIP. It creates `North-Pole-1.0-Java-26.4.1.zip`. It places `LICENSE.txt`, `pack.mcmeta`, `pack.png` and `data` at the archive root, then reads every entry back and compares its SHA-256 hash with the file on disk. It packages all files under `pack`. If you remove a generated resource, remove its obsolete output file too. Keep unrelated files outside the pack tree.
 
 To compile to an isolated directory, set the environment variable `NP_PACK` to a new output path for the Node command. The packaging script always reads the project’s `pack` folder.
+
+Run these commands from a checkout that includes the root `LICENSE.txt` and `source/` directory. The original `v1.0` Git tag predates the license file. Its automatic source archives rebuild the first 1.0 ZIP. See the [1.0 release](https://github.com/Harumin-GamingFervor/North-Pole/releases/tag/v1.0) for a link to the exact source of the updated ZIP.
 
 The generated folder and ZIP are excluded from Git. For the exact 1.0 archive, see [release assets](https://github.com/Harumin-GamingFervor/North-Pole/releases/tag/v1.0). The [test report](../Verification.md) includes its SHA-256 digest. ZIP compression can vary between runtimes.
 

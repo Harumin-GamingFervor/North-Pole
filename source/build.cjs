@@ -17,9 +17,12 @@ const fn=(p,lines)=>write('data/northpole/function/'+p+'.mcfunction',lines.join(
 const mc=(p,o,compact=false)=>json(p,o,'minecraft',compact);
 const id=s=>'northpole:'+s;
 const M=s=>'minecraft:'+s;
+// Copy the community license verbatim to both standard and NP_PACK builds.
+const license=fs.readFileSync(path.join(project,'LICENSE.txt'));
+if(!license.toString('utf8').trim())throw Error('Empty LICENSE.txt');
+write('LICENSE.txt',license);
 write('pack.mcmeta',{pack:{description:{text:'North Pole',color:'dark_green',bold:true,extra:[{text:'  /  The Midnight Chime',bold:false,color:'dark_red'},{text:'\nLetters & Lights  /  Java 26.4.1  /  v1.0',bold:false,color:'gray'}]},min_format:[129,0],max_format:[129,0]}});
 const ctx={fs,path,write,van,report,json,fn,mc,id,M,out,project,spacing:144,ground:215};
 for(const module of ['terrain','settlement','gifts','chime','post','lights','icon'])require('./'+module+'.cjs')(ctx);
 save();
 console.log(files.size+' files written to '+out);
-
