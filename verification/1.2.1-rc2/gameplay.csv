@@ -1,0 +1,11 @@
+seed,rotation,workshop_offset,signs,clues,books,beds,sealed_containers,map_tables,two_players,inventory_protected,replay_locked,encore,postcard_transfer,show_cleanup
+1009,CLOCKWISE_90,0,42,4,6,15,30,4,pass,pass,pass,pass,pass,pass
+120,CLOCKWISE_180,1,42,4,6,15,30,4,pass,pass,pass,pass,pass,pass
+1456,CLOCKWISE_180,0,42,4,6,15,30,4,pass,pass,pass,pass,pass,pass
+1510,COUNTERCLOCKWISE_90,-1,42,4,6,15,30,4,pass,pass,pass,pass,pass,pass
+2641,NONE,0,42,4,6,15,30,4,pass,pass,pass,pass,pass,pass
+314,NONE,0,42,4,6,15,30,4,pass,pass,pass,pass,pass,pass
+425,COUNTERCLOCKWISE_90,0,42,4,6,15,30,4,pass,pass,pass,pass,pass,pass
+518,COUNTERCLOCKWISE_90,-1,42,4,6,15,30,4,pass,pass,pass,pass,pass,pass
+90,NONE,-1,42,4,6,15,30,4,pass,pass,pass,pass,pass,pass
+990,COUNTERCLOCKWISE_90,0,42,4,6,15,30,4,pass,pass,pass,pass,pass,pass

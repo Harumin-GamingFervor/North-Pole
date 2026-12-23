@@ -1,0 +1,41 @@
+seed,rotation,x,z,sign_rotation,square_left,square_right,ring_road_left,ring_road_right
+1009,CLOCKWISE_90,-12,-12,14,Cocoa House,Iceworks,Iceworks,Cocoa House
+1009,CLOCKWISE_90,-12,12,10,Peppermint,Winter Garden,Winter Garden,Peppermint
+1009,CLOCKWISE_90,12,-12,2,Runner Repair,Bell Loft,Bell Loft,Runner Repair
+1009,CLOCKWISE_90,12,12,6,Observatory,Route Archive,Route Archive,Observatory
+120,CLOCKWISE_180,-12,-12,14,Peppermint,Winter Garden,Winter Garden,Peppermint
+120,CLOCKWISE_180,-12,12,10,Observatory,Route Archive,Route Archive,Observatory
+120,CLOCKWISE_180,12,-12,2,Cocoa House,Iceworks,Iceworks,Cocoa House
+120,CLOCKWISE_180,12,12,6,Runner Repair,Bell Loft,Bell Loft,Runner Repair
+1456,CLOCKWISE_180,-12,-12,14,Peppermint,Winter Garden,Winter Garden,Peppermint
+1456,CLOCKWISE_180,-12,12,10,Observatory,Route Archive,Route Archive,Observatory
+1456,CLOCKWISE_180,12,-12,2,Cocoa House,Iceworks,Iceworks,Cocoa House
+1456,CLOCKWISE_180,12,12,6,Runner Repair,Bell Loft,Bell Loft,Runner Repair
+1510,COUNTERCLOCKWISE_90,-12,-12,14,Observatory,Route Archive,Route Archive,Observatory
+1510,COUNTERCLOCKWISE_90,-12,12,10,Runner Repair,Bell Loft,Bell Loft,Runner Repair
+1510,COUNTERCLOCKWISE_90,12,-12,2,Peppermint,Winter Garden,Winter Garden,Peppermint
+1510,COUNTERCLOCKWISE_90,12,12,6,Cocoa House,Iceworks,Iceworks,Cocoa House
+2641,NONE,-12,-12,14,Runner Repair,Bell Loft,Bell Loft,Runner Repair
+2641,NONE,-12,12,10,Cocoa House,Iceworks,Iceworks,Cocoa House
+2641,NONE,12,-12,2,Observatory,Route Archive,Route Archive,Observatory
+2641,NONE,12,12,6,Peppermint,Winter Garden,Winter Garden,Peppermint
+314,NONE,-12,-12,14,Runner Repair,Bell Loft,Bell Loft,Runner Repair
+314,NONE,-12,12,10,Cocoa House,Iceworks,Iceworks,Cocoa House
+314,NONE,12,-12,2,Observatory,Route Archive,Route Archive,Observatory
+314,NONE,12,12,6,Peppermint,Winter Garden,Winter Garden,Peppermint
+425,COUNTERCLOCKWISE_90,-12,-12,14,Observatory,Route Archive,Route Archive,Observatory
+425,COUNTERCLOCKWISE_90,-12,12,10,Runner Repair,Bell Loft,Bell Loft,Runner Repair
+425,COUNTERCLOCKWISE_90,12,-12,2,Peppermint,Winter Garden,Winter Garden,Peppermint
+425,COUNTERCLOCKWISE_90,12,12,6,Cocoa House,Iceworks,Iceworks,Cocoa House
+518,COUNTERCLOCKWISE_90,-12,-12,14,Observatory,Route Archive,Route Archive,Observatory
+518,COUNTERCLOCKWISE_90,-12,12,10,Runner Repair,Bell Loft,Bell Loft,Runner Repair
+518,COUNTERCLOCKWISE_90,12,-12,2,Peppermint,Winter Garden,Winter Garden,Peppermint
+518,COUNTERCLOCKWISE_90,12,12,6,Cocoa House,Iceworks,Iceworks,Cocoa House
+90,NONE,-12,-12,14,Runner Repair,Bell Loft,Bell Loft,Runner Repair
+90,NONE,-12,12,10,Cocoa House,Iceworks,Iceworks,Cocoa House
+90,NONE,12,-12,2,Observatory,Route Archive,Route Archive,Observatory
+90,NONE,12,12,6,Peppermint,Winter Garden,Winter Garden,Peppermint
+990,COUNTERCLOCKWISE_90,-12,-12,14,Observatory,Route Archive,Route Archive,Observatory
+990,COUNTERCLOCKWISE_90,-12,12,10,Runner Repair,Bell Loft,Bell Loft,Runner Repair
+990,COUNTERCLOCKWISE_90,12,-12,2,Peppermint,Winter Garden,Winter Garden,Peppermint
+990,COUNTERCLOCKWISE_90,12,12,6,Cocoa House,Iceworks,Iceworks,Cocoa House

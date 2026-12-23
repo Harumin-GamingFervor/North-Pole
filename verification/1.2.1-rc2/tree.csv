@@ -1,0 +1,13 @@
+build,local_x,local_z,deck,first_block,second_block,overhead,standing_y,obstructed,without_carpet_obstructed,inbound_paths,outbound_paths
+1.2.1-rc1,-3,2,spruce_planks,red_wool,white_carpet,spruce_leaves,217.0625,true,false,4,4
+1.2.1-rc1,4,0,spruce_planks,lime_wool,white_carpet,spruce_leaves,217.0625,true,false,4,4
+1.2.1-rc1,-1,-4,spruce_planks,yellow_wool,white_carpet,spruce_leaves,217.0625,true,false,4,4
+1.2.1-rc1,1,4,spruce_planks,cyan_wool,white_carpet,spruce_leaves,217.0625,true,false,4,4
+1.2.1-rc1,-4,1,spruce_planks,blue_wool,white_carpet,spruce_leaves,217.0625,true,false,4,4
+1.2.1-rc1,-4,3,spruce_planks,green_wool,white_carpet,spruce_leaves,217.0625,true,false,4,4
+1.2.1-rc2,-3,2,white_wool,air,air,spruce_leaves,216.0,false,false,4,4
+1.2.1-rc2,4,0,spruce_planks,air,air,spruce_leaves,216.0,false,false,4,4
+1.2.1-rc2,-1,-4,spruce_planks,air,air,spruce_leaves,216.0,false,false,4,4
+1.2.1-rc2,1,4,spruce_planks,air,air,spruce_leaves,216.0,false,false,4,4
+1.2.1-rc2,-4,1,blue_wool,air,air,spruce_leaves,216.0,false,false,4,4
+1.2.1-rc2,-4,3,blue_wool,air,air,spruce_leaves,216.0,false,false,4,4
