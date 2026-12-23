@@ -1,0 +1,69 @@
+North Pole Community License
+Copyright (c) 2026 Harumin-GamingFervor
+All rights reserved except as expressly permitted below.
+
+This license covers the original North Pole data pack, its generator and
+source code, structures, writing, artwork and documentation to the extent
+Harumin-GamingFervor holds the rights to them. It also covers the original
+1.0 download and source published before this notice was included.
+
+What you may do without asking
+-----------------------------
+
+* Download, install and play North Pole in singleplayer. Run it on private
+  or public multiplayer servers. You may make copies for these uses and
+  for backups.
+* Modify the pack for your own personal use, including a private world
+  or private server. Keep your changes private except when submitting
+  a fix to this project as described below.
+* Include an unmodified copy in a free modpack. Keep this license with
+  the pack, credit Harumin-GamingFervor and link to the official project
+  in the modpack description or credits. A suggested credit appears below.
+
+  North Pole by Harumin-GamingFervor
+  https://github.com/Harumin-GamingFervor/North-Pole
+
+* Record and share your gameplay, screenshots, videos and livestreams.
+  This includes monetized YouTube videos and streams, subject to
+  Minecraft's rules.
+* Read, study, build and test the source to learn how the pack works.
+  You may fork the project on GitHub and share changes there to submit
+  bug fixes to the official repository. You retain your rights in your
+  contributions. By submitting a fix, you allow the project to review,
+  modify and distribute that fix as part of North Pole under this license.
+
+When you need permission
+------------------------
+
+Ask Harumin-GamingFervor for written permission before independently
+reuploading or mirroring the pack, publishing a modified version, or
+copying its buildings or other protected material into another published
+data pack or project. Giving credit alone does not grant these rights.
+You can always share a link to the official project.
+
+You may request permission through the project's GitHub issues page.
+https://github.com/Harumin-GamingFervor/North-Pole/issues
+
+What you may not do
+-------------------
+
+* Sell the pack, charge for a download or put the pack itself behind a
+  paywall, including as part of a paid bundle.
+* Claim North Pole or its original content as your own, or present an
+  unofficial version as an official release.
+
+Other rights
+------------
+
+Mojang's and Microsoft's content, including vanilla game data and the
+vanilla material in the build snapshot and generated files, is excluded.
+Third-party rights remain with their respective owners. This license
+does not limit rights you already have under applicable law or GitHub's
+terms for public repositories.
+
+Minecraft's EULA and Usage Guidelines apply separately.
+https://www.minecraft.net/en-us/eula
+https://www.minecraft.net/en-us/usage-guidelines
+
+North Pole is an unofficial Minecraft project and is not approved by or
+associated with Mojang or Microsoft.

@@ -21,10 +21,16 @@ Choose `North-Pole-1.0-Java-26.4.1.zip` from the [release assets](https://github
 
 The pack replaces the Overworld definition and adds map rolls to three vanilla chest tables. Packs replacing the same files require a manual merge. Existing chunks retain their terrain and buildings.
 
+## License and sharing
+
+The [North Pole Community License](LICENSE.txt) covers both 1.0 downloads. You can play on servers, make personal edits, study the source, submit fixes, and make videos and streams, including monetized ones. Free modpacks may include the unmodified pack with the license, credit and a [link to the project](https://github.com/Harumin-GamingFervor/North-Pole).
+
+Please [ask first](https://github.com/Harumin-GamingFervor/North-Pole/issues/new/choose) before reuploading the pack independently, publishing a modified version or reusing its buildings in another published project. Selling the pack, putting it behind a paywall and claiming it as your own are prohibited. [Read the permissions summary](README.md#license-and-permissions).
+
 ## Build identification
 
-The release contains 271 files in a 588,490-byte ZIP, with data pack format 129.0. All game content matches the final tested candidate. Only the displayed version changed.
+The updated 1.0 ZIP contains 272 files in 589,926 bytes. It adds only `LICENSE.txt` at the root. All 271 files from the first 1.0 download are unchanged, including the metadata and data pack format 129.0. If you already have 1.0, you can keep playing without reinstalling.
 
-**SHA-256** `b007344b9a3e6c09049ae9956c03a3b89b29312d074ccc508af8ac170f163941`
+**SHA-256** `b8b2074203fd6cff89bcd715fcedae0e066c3a05cb7cbef6d7a869645512e4fd`
 
 [Verification and compatibility](Verification.md) · [Source guide](source/README.md)

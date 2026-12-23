@@ -4,16 +4,23 @@
 
 ## Official build
 
-On December 23, 2026, a clean build from the editable source produced a 588,490-byte ZIP. Each entry was compared with the corresponding file on disk. The archive root contains `pack.mcmeta`, `pack.png` and `data/`.
+On December 23, 2026, the [North Pole Community License](LICENSE.txt) was added to version 1.0. The updated ZIP contains 272 files and is 589,926 bytes. Its root contains `LICENSE.txt`, `pack.mcmeta`, `pack.png` and `data/`.
 
 | Check | Result |
 | --- | --- |
-| Pack contents | 154 JSON resources, 68 structure templates, 47 functions, one icon and one metadata file |
-| Comparison with the approved RC2 ZIP | All 271 paths matched. The 270 resources outside `pack.mcmeta` were byte-for-byte identical. |
+| Pack contents | 154 JSON resources, 68 structure templates, 47 functions, one icon, one metadata file and the license |
+| Comparison with the original public 1.0 ZIP | All 271 original files matched byte for byte. The only new entry was `LICENSE.txt`, identical to the license in the repository. |
+| Comparison with the approved RC2 ZIP | All 270 resources outside `pack.mcmeta` matched. The version label changed for 1.0, and the license was added separately. |
 | Metadata | The pack list now displays v1.0. Format 129.0 is unchanged. |
-| SHA-256 | `b007344b9a3e6c09049ae9956c03a3b89b29312d074ccc508af8ac170f163941` |
+| SHA-256 | `b8b2074203fd6cff89bcd715fcedae0e066c3a05cb7cbef6d7a869645512e4fd` |
 
-### Fresh runs with the release ZIP
+A clean rebuild produced the same archive. Packaging also rejected a missing or altered license without overwriting the previous ZIP.
+
+### Gameplay check with the license included
+
+On seed `2641` the Java 26.4.1 server engine loaded the updated ZIP and generated all 21 lots. The four two-sided corner boards and the Yule Fair directions passed their separate checks. Two simulated players tested map discovery, the full-inventory retry, one gift per player, a postcard transfer, the outdoor lights and the bell encore. All checks passed.
+
+### Gameplay checks on the original 1.0 download
 
 The Java 26.4.1 server engine generated three villages using the packaged release and a separate test harness. Two simulated players tried the music box at each of the three workshop heights.
 
